@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+models/
+data/external/
+results/*.log
+docs/
+scripts/build_article.py
+scripts/build_cover_letter.py
+scripts/build_docx.py
+scripts/paper_refs.py
