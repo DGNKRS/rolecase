@@ -1,6 +1,6 @@
 # RoleCase: word order vs. case in Russian and Kazakh sentence encoders
 
-Code and data for the article *"Word order or case? Diagnosing and repairing argument-role blindness of sentence encoders in Russian and Kazakh"* (B.Kh. Abdygalym, N.R. Degenbaev).
+Code and data for the article *"Word order or case? Sentence encoders in Russian and Kazakh"* (N.R. Degenbaev, B.Kh. Abdygalym).
 
 Existing adversarial paraphrase benchmarks (PAWS, PAWS-X, RuPAWS) follow English logic: meaning changes together with word order. In Russian and Kazakh, roles are marked by **case**, so the two cues can be separated:
 
